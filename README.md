@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+
+---
+
 <p align="center">
  <h2 align="center">ShowCoordinates</h2>
  <p align="center">A simple coordinates plugins for PocketMine-MP.</p>
@@ -10,7 +15,7 @@
 
 ### ⚙️ Commands
 ```
-• use /coords or /coordinate to toggle cordinate display
+use /coords or /coordinate to toggle cordinate display
 ```
 
 ### 📍 How To Use
